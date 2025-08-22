@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10b981">
+  <title>لوحة الإنجازات — رياضيات سادس | مشروع اختبارات نافس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="./nafes.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="./index.html" aria-label="الصفحة الرئيسية">
+      <i class="fas fa-chart-line me-2" aria-hidden="true"></i> مشروع اختبارات نافس — رياضيات سادس
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="فتح/طي القائمة">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto" style="margin-left: 2rem;">
+        <li class="nav-item"><a class="nav-link" href="./index.html"><i class="fas fa-home me-1"></i> الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="./resources.html"><i class="fas fa-book me-1"></i> الموارد</a></li>
+        <li class="nav-item"><a class="nav-link" href="./analytics.html"><i class="fas fa-chart-column me-1"></i> التحليل</a></li>
+        <li class="nav-item"><a class="nav-link" href="./plan.html"><i class="fas fa-road me-1"></i> خطة العمل</a></li>
+        <li class="nav-item"><a class="nav-link" href="./achievements.html"><i class="fas fa-trophy me-1"></i> لوحة الإنجازات</a></li>
+        <li class="nav-item"><a class="nav-link" href="./coordinator-register.html"><i class="fas fa-user-plus me-1"></i> تسجيل معلم/ة</a></li>
+        <li class="nav-item"><a class="nav-link" href="./coordinator-login.html"><i class="fas fa-user-tie me-1"></i> دخول المعلمين</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="py-4">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h1 class="h3 mb-2"><i class="fas fa-trophy me-2 text-success"></i> لوحة الإنجازات — رياضيات سادس</h1>
+            <p class="text-muted mb-0">أضف فصولاً وطلابًا وسجّل النقاط. تُحفَظ البيانات محليًا على جهازك.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+<!-- ===== ملخص التحسّن ===== -->
+<div class="row mb-3" id="improve-summary">
+  <div class="col-12">
+    <div class="card">
+      <div class="card-body d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <div class="h5 mb-0">ملخص التحسّن</div>
+        <div class="text-muted-2">
+          الأساس: <strong id="sum-baseline">—</strong> • الحالية: <strong id="sum-current">—</strong> • التحسّن: <strong id="sum-improve">—</strong>
+        </div>
+        <div id="sum-badge" class="badge rounded-pill" style="background:#fce7f3; color:#9d174d; font-weight:700;">بانتظار البيانات</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== أوسمة التحسّن (جوائز) ===== -->
+<div class="row g-3 mb-3" id="awards">
+  <div class="col-lg-3 col-md-6">
+    <div class="card award-card h-100">
+      <div class="card-body d-flex align-items-start gap-3">
+        <i class="fas fa-trophy fa-2x text-success flex-shrink-0"></i>
+        <div>
+          <h5 class="mb-1 fw-bold">مدرسة رائدة</h5>
+          <p class="text-muted-2 mb-0">تحقيق الهدف السنوي ونشر ممارسات فاعلة للمجتمع.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-3 col-md-6">
+    <div class="card award-card h-100" data-threshold="20">
+      <div class="card-body d-flex align-items-start gap-3">
+        <i class="fas fa-medal fa-2x flex-shrink-0" style="color:#22c55e"></i>
+        <div>
+          <h5 class="mb-1 fw-bold">وسام تحسّن 20%</h5>
+          <p class="text-muted-2 mb-0">تحسّن قوي ومستدام بنسبة ≥ 20%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-3 col-md-6">
+    <div class="card award-card h-100" data-threshold="10">
+      <div class="card-body d-flex align-items-start gap-3">
+        <i class="fas fa-medal fa-2x flex-shrink-0" style="color:#6b7280"></i>
+        <div>
+          <h5 class="mb-1 fw-bold">وسام تحسّن 10%</h5>
+          <p class="text-muted-2 mb-0">تحسّن متوسط للمدرسة/الفصل بنسبة ≥ 10%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-3 col-md-6">
+    <div class="card award-card h-100" data-threshold="5">
+      <div class="card-body d-flex align-items-start gap-3">
+        <i class="fas fa-medal fa-2x flex-shrink-0" style="color:#f59e0b"></i>
+        <div>
+          <h5 class="mb-1 fw-bold">وسام تحسّن 5%</h5>
+          <p class="text-muted-2 mb-0">تحسّن متوسط المدرسة/الفصل بنسبة ≥ 5%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== كيف يُحتسب التحسّن؟ ===== -->
+<div class="row mb-3" id="how-improve">
+  <div class="col-12">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="section-title"><i class="fas fa-clipboard-check me-2 text-success"></i> كيف يُحتسب التحسّن؟</h5>
+        <ol class="mb-0 text-muted-2">
+          <li>اذهبي إلى صفحة <a href="./analytics.html">التحليل</a> وشخّصي مستويات الطلاب.</li>
+          <li>احسبي نسبة الإتقان (متقدّم + مقترب) للفصل/المدرسة في بداية الفترة وفي نهايتها.</li>
+          <li>قيمة التحسّن = <code>النتيجة الحالية − خط الأساس</code> (بالنقاط المئوية).</li>
+          <li>عند توثيق الأدلة (نماذج، صور ورش، خطط علاجية)، تُمنح الأوسمة وفق النسبة المحققة.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="section-title"><i class="fas fa-people-roof me-2 text-success"></i> فصول</h5>
+            <div class="d-flex gap-2 mb-2">
+              <input id="class-name" class="form-control" placeholder="مثال: 6/أ">
+              <button class="btn btn-primary text-white" id="add-class"><i class="fas fa-plus"></i></button>
+            </div>
+            <ul class="list-group" id="classes-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="section-title"><i class="fas fa-user-graduate me-2 text-success"></i> طلاب</h5>
+            <div class="row g-2 mb-2">
+              <div class="col-4"><input id="student-name" class="form-control" placeholder="الاسم"></div>
+              <div class="col-4"><input id="student-class" class="form-control" placeholder="الفصل (6/أ)"></div>
+              <div class="col-3"><input id="student-points" type="number" class="form-control" placeholder="نقاط" value="0"></div>
+              <div class="col-1 d-grid"><button class="btn btn-primary text-white" id="add-student"><i class="fas fa-plus"></i></button></div>
+            </div>
+            <ul class="list-group" id="students-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="section-title"><i class="fas fa-ranking-star me-2 text-success"></i> ترتيب أعلى 10 طلاب</h5>
+            <ol id="top10" class="mb-0"></ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="mt-5">
+ <div class="container py-3">
+ <div class="row mb-3 align-items-center text-white">
+ <div class="col-lg-6 text-center mb-2">
+ <h6 class="mb-2 fw-bold text-warning"><i class="fas fa-cogs me-2"></i> مشروع</h6>
+ <p class="mb-1">ملتقى معلمي ومعلمات الرياضيات</p>
+ </div>
+ <div class="col-lg-6 text-center mb-2">
+ <h6 class="mb-2 fw-bold text-info"><i class="fas fa-phone me-2"></i> اتصل بنا</h6>
+ <div>
+ <small class="text-light me-2">للبنين:</small>
+ <a href="https://api.whatsapp.com/send?phone=996050000000" data-wa="boys" target="_blank" rel="noopener" class="btn btn-success btn-sm me-2"><i class="fab fa-whatsapp me-1"></i> تواصل</a>
+ <small class="text-light me-2">للبنات:</small>
+ <a href="https://api.whatsapp.com/send?phone=996050000000" data-wa="girls" target="_blank" rel="noopener" class="btn btn-info btn-sm text-white"><i class="fab fa-whatsapp me-1"></i> تواصل</a>
+ </div>
+ </div>
+ </div>
+ <hr class="border-secondary my-2">
+ <div class="row align-items-center">
+ <div class="col-12 text-center text-white"><small class="d-block mt-1">برمجة : ا/ فاطمة هزازي , ملتقى معلمي ومعلمات الرياضيات</small></div>
+ </div>
+ </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./nafes.js"></script>
+</body>
+</html>
